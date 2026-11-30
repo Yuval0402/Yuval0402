@@ -4,7 +4,7 @@ Computer science student focused on machine learning, data analytics, and applie
 
 B.Tech Computer Science Engineering student at Parul Institute of Technology (2023 - 2027), Vadodara, India. Currently seeking opportunities in Data Science, Machine Learning, and Analytics.
 
-[Portfolio](https://YOUR-PORTFOLIO-URL) · [Email](mailto:yuval.patel2005@gmail.com) · [LinkedIn](www.linkedin.com/in/yuvalpatel) 
+[Portfolio](https://YOUR-PORTFOLIO-URL) · [Email](mailto:yuval.patel2005@gmail.com) · [LinkedIn](https://www.linkedin.com/in/yuvalpatel) 
 
 ---
 
